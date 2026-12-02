@@ -1,4 +1,4 @@
-#Operating System Simulator
+# Operating System Simulator
 
 An interactive, GUI-based Operating System Simulator developed in **Java** (built with Eclipse) to demonstrate core OS concepts, resource management, and scheduling algorithms with dynamic user inputs and real-time visual results.
 
