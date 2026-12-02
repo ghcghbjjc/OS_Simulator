@@ -60,14 +60,13 @@ No IDE setup required—just download and run the packaged application:
 
 ---
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
-├── src/               # Java source code files
-├── bin/               # Compiled .class files (if tracked)
-├── OS-Simulator.jar   # Runnable JAR archive
-├── OS-Simulator.exe   # Windows executable (packaged with Launch4j)
-└── README.md          # Project documentation
+├── src/                   # Java source code files
+├── MiniOSSimulator.jar    # Runnable JAR archive
+├── minioss.exe            # Windows executable (packaged with Launch4j)
+└── README.md              # Project documentation
 ```
 
 ---
