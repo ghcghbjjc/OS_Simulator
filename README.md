@@ -60,7 +60,7 @@ No IDE setup required—just download and run the packaged application:
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 ├── src/                   # Java source code files
