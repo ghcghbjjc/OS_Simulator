@@ -74,7 +74,7 @@ No IDE setup required—just download and run the packaged application:
 ## Screenshots
 
 <img width="932" height="730" alt="{F588F90F-EAD0-4A81-B663-064116BF6083}" src="https://github.com/user-attachments/assets/2838229e-82fe-446b-8ade-e5a104073fba" />
-<img width="920" height="722" alt="{D9810A21-E208-4BF1-A3CD-27AF18ABFED3}" src="https://github.com/user-attachments/assets/041abcdf-fcea-48f5-88f2-8749732a03a2" />
+
 
 
 ---
